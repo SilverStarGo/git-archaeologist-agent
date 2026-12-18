@@ -25,10 +25,10 @@ Claude Code에 한 줄씩 입력한 뒤, Claude Code를 새로 연다.
 
 ## 2. 사용 예시
 
-`@`를 치고 목록에서 `git-archaeologist`를 고르거나 이름을 직접 입력한다.
+`@`를 치고 목록에서 `git-archaeologist:git-archaeologist`를 고른다. 플러그인으로 설치하면 Agent 이름 앞에 플러그인 이름이 붙는다.
 
 ```
-@agent-git-archaeologist src/app.py 의 이 함수는 왜 이렇게 생겼어?
+@agent-git-archaeologist:git-archaeologist src/app.py 의 이 함수는 왜 이렇게 생겼어?
 ```
 
 보고서 예시(설명용)
