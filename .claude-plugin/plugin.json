@@ -1,0 +1,5 @@
+{
+  "name": "git-archaeologist",
+  "description": "낯선 코드를 만났을 때 git 기록을 파서 유물 보고서로 알려주는 고고학자 Agent",
+  "version": "1.0.0"
+}
